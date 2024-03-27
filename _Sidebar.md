@@ -1,19 +1,11 @@
 Sidebar Test
 
-*Cool*
+# Title A
+## Title B
+## Title B
+## Title B
 
-and
-
-good
-
-*Cool*
-
-and
-
-good
-
-*Cool*
-
-and
-
-good
+# Title A
+## Title B
+## Title B
+## Title B
